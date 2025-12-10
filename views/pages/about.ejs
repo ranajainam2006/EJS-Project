@@ -1,0 +1,83 @@
+<%- include("../layout/headSection") %>
+<%- include("../layout/header") %>
+
+
+
+    <main>
+        <section class="container my-5">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="card shadow-lg border-0">
+                        <div class="card-header bg-primary text-white">
+                            <h2 class="card-title mb-0">About Us</h2>
+                        </div>
+                        <div class="card-body p-5">
+                            <h3 class="text-primary mb-3">A multidisciplinary crew with a product-first mindset</h3>
+                            <p class="lead text-muted mb-4">
+                                We design, build, and launch digital products that solve real problems.
+                                Every engagement pairs strategy, design, engineering, and growth so you get outcomes, not just deliverables.
+                            </p>
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="card bg-light border-0 h-100">
+                                        <div class="card-body">
+                                            <h5 class="card-title text-primary">Our Mission</h5>
+                                            <p class="card-text text-muted">Deliver products that feel crafted, purposeful, and measurably valuable.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card bg-light border-0 h-100">
+                                        <div class="card-body">
+                                            <h5 class="card-title text-primary">Our Values</h5>
+                                            <p class="card-text text-muted">Collaboration, clarity, accessibility, and relentless learning guide our work.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container pb-5">
+            <div class="row mb-4 text-center">
+                <div class="col-12">
+                    <h3 class="fw-bold text-primary">Meet the team</h3>
+                    <p class="text-muted">Leads who stay hands-on from discovery to launch.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <% team.forEach((member) => { %>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title text-primary fw-bold"><%= member.name %></h5>
+                                <p class="text-muted mb-1"><%= member.role %></p>
+                                <small class="text-secondary"><%= member.focus %></small>
+                            </div>
+                        </div>
+                    </div>
+                <% }) %>
+            </div>
+        </section>
+
+        <section class="bg-primary text-light py-5">
+            <div class="container text-center">
+                <h4 class="fw-bold mb-3">Want to work together?</h4>
+                <p class="mb-4">We can start with a discovery call to map needs, timelines, and outcomes.</p>
+                <a href="/contact" class="btn btn-light text-primary fw-semibold">Book a session</a>
+            </div>
+        </section>
+    </main>
+
+
+    <%- include("../layout/footer") %>
+
+
+
+
+
+
+  

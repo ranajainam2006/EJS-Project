@@ -1,0 +1,38 @@
+<%- include("../layout/headSection") %>
+<%- include("../layout/header") %>
+
+<main>
+    <section class="bg-light py-5">
+        <div class="container text-center">
+            <h1 class="fw-bold text-primary mb-3">Gallery</h1>
+            <p class="text-muted mb-0">Snapshots from recent launches and experiments.</p>
+        </div>
+    </section>
+
+    <section class="container my-5">
+        <div class="row g-4">
+            <% gallery.forEach((item) => { %>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="<%= item.image %>" class="card-img-top img-fluid" alt="<%= item.title %>" style="height: 230px; object-fit: cover;">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary fw-bold"><%= item.title %></h5>
+                            <p class="text-muted mb-0"><%= item.description %></p>
+                        </div>
+                    </div>
+                </div>
+            <% }) %>
+        </div>
+    </section>
+
+    <section class="bg-primary text-light py-5">
+        <div class="container text-center">
+            <h4 class="fw-bold mb-3">See more work</h4>
+            <p class="mb-4">Request a tailored walkthrough for your industry.</p>
+            <a href="/contact" class="btn btn-light text-primary fw-semibold">Request a demo</a>
+        </div>
+    </section>
+</main>
+
+<%- include("../layout/footer") %>
+

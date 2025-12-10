@@ -1,0 +1,60 @@
+<%- include("../layout/headSection") %>
+<%- include("../layout/header") %>
+
+<main>
+    <section class="bg-light py-5">
+        <div class="container text-center">
+            <h1 class="fw-bold text-primary mb-3">Contact Us</h1>
+            <p class="text-muted mb-0">Tell us about your product, timeline, and goals.</p>
+        </div>
+    </section>
+
+    <section class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card shadow-lg border-0">
+                    <div class="card-body p-5">
+                        <form class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold text-primary">Name</label>
+                                <input type="text" class="form-control" placeholder="Jane Doe">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold text-primary">Email</label>
+                                <input type="email" class="form-control" placeholder="name@email.com">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-semibold text-primary">Project type</label>
+                                <select class="form-select">
+                                    <option>Product design</option>
+                                    <option>Web / app build</option>
+                                    <option>Growth & lifecycle</option>
+                                    <option>Research & discovery</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-semibold text-primary">Goals</label>
+                                <textarea class="form-control" rows="4" placeholder="What are you hoping to achieve?"></textarea>
+                            </div>
+                            <div class="col-12 d-flex justify-content-end">
+                                <button type="submit" class="btn btn-primary px-4">Send message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-primary text-light py-5">
+        <div class="container text-center">
+            <h4 class="fw-bold mb-2">Prefer to talk live?</h4>
+            <p class="mb-4">We can meet over video or in person—whatever is easiest for you.</p>
+            <a href="mailto:hello@example.com" class="btn btn-light text-primary fw-semibold">Email us</a>
+        </div>
+    </section>
+</main>
+
+<%- include("../layout/footer") %>
+

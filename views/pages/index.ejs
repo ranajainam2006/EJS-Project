@@ -1,0 +1,85 @@
+<%- include("../layout/headSection") %>
+<%- include("../layout/header") %>
+
+
+
+    <main>
+      <section class="bg-light py-5">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <h1 class="display-4 fw-bold text-primary mb-3">We build digital products that people love.</h1>
+              <p class="lead text-muted mb-4">Strategy, design, engineering, and growth teams working as one crew to ship outcomes that matter.</p>
+              <div class="d-flex gap-3">
+                <a href="/services" class="btn btn-primary btn-lg">Explore services</a>
+                <a href="/contact" class="btn btn-outline-primary btn-lg">Talk with us</a>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="card shadow-lg border-0">
+                <div class="card-body p-4">
+                  <div class="d-flex align-items-center mb-3">
+                    <span class="badge bg-success me-3">New</span>
+                    <span class="text-muted">Recent launch</span>
+                  </div>
+                  <h3 class="fw-bold text-primary">Insights Hub</h3>
+                  <p class="text-muted">Executive dashboards, experiments, and automation for a global SaaS team—delivered in eight weeks.</p>
+                  <div class="d-flex flex-wrap gap-2">
+                    <span class="badge bg-primary-subtle text-primary">Product</span>
+                    <span class="badge bg-primary-subtle text-primary">Design</span>
+                    <span class="badge bg-primary-subtle text-primary">Engineering</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container my-5">
+        <div class="row mb-4 text-center">
+          <div class="col-12">
+            <h2 class="fw-bold text-primary">Featured services</h2>
+            <p class="text-muted">A quick look at the work we love doing most.</p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <% services.slice(0, 3).forEach((ele) => { %>
+            <div class="col-lg-4 col-md-6">
+              <div class="card h-100 border-0 shadow-sm">
+                <img src="<%= ele.profile %>" alt="<%= ele.title %>" class="card-img-top img-fluid" style="height: 220px; object-fit: cover;">
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title fw-bold text-primary"><%= ele.title %></h3>
+                  <p class="card-text text-muted flex-grow-1"><%= ele.content %></p>
+                  <a href="/services" class="btn btn-outline-primary mt-auto">See all services</a>
+                </div>
+              </div>
+            </div>
+          <% }) %>
+        </div>
+      </section>
+
+      <section class="bg-primary text-light py-5">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-8">
+              <h3 class="fw-bold mb-2">Ready to build your next release?</h3>
+              <p class="mb-0">Tell us about your goals and we will assemble the right squad.</p>
+            </div>
+            <div class="col-md-4 text-md-end mt-3 mt-md-0">
+              <a href="/contact" class="btn btn-light text-primary fw-semibold">Schedule a call</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <%- include("../layout/footer") %>
+
+
+
+
+
+
+  

@@ -1,0 +1,39 @@
+<%- include("../layout/headSection") %>
+<%- include("../layout/header") %>
+
+<main>
+    <section class="bg-light py-5">
+        <div class="container text-center">
+            <h1 class="fw-bold text-primary mb-3">Services crafted for outcomes</h1>
+            <p class="text-muted mb-0">End-to-end support from discovery to launch.</p>
+        </div>
+    </section>
+
+    <section class="container my-5">
+        <div class="row g-4">
+            <% services.forEach((ele) => { %>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="<%= ele.profile %>" alt="<%= ele.title %>" class="card-img-top img-fluid" style="height: 230px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title fw-bold text-primary"><%= ele.title %></h3>
+                            <p class="card-text text-muted flex-grow-1"><%= ele.content %></p>
+                            <a href="/contact" class="btn btn-primary mt-auto">Start a project</a>
+                        </div>
+                    </div>
+                </div>
+            <% }) %>
+        </div>
+    </section>
+
+    <section class="bg-primary text-light py-5">
+        <div class="container text-center">
+            <h4 class="fw-bold mb-3">Not sure where to start?</h4>
+            <p class="mb-4">We can help map a roadmap in under an hour.</p>
+            <a href="/contact" class="btn btn-light text-primary fw-semibold">Schedule a call</a>
+        </div>
+    </section>
+</main>
+
+<%- include("../layout/footer") %>
+
